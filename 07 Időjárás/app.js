@@ -1,4 +1,4 @@
-const APIKey = 'e2d2e85e0f4624e1f634ab4e592b6bac';
+const APIKey = 'api-key';
 const description = document.getElementById('description');
 const temperature = document.getElementById('temperature');
 const weatherIcon = document.getElementById('weather-icon');
@@ -34,5 +34,6 @@ form.onsubmit = function(e) {
     e.preventDefault();
     fetchWeatherData();
     city.focus();
+
 
 }
